@@ -1,2 +1,12 @@
+from add import add
+from sub import sub
+from mul import mul
+
 print("Calculator Application")
-print("Features will be added soon")
+
+a = 10
+b = 5
+
+print("Addition:", add(a, b))
+print("Subtraction:", sub(a, b))
+print("Multiplication:", mul(a, b))
